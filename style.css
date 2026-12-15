@@ -33,15 +33,20 @@
 
 }
 
+html, body {
+  overflow-x: clip;
+  max-width: 100%;
+}
 
 
 body{
     background-color:var(--bgcolor);
 }
 .nav{
+    margin:0.5rem;
     display: flex; 
     gap:11.81rem;
-    margin-left:0.5rem ;
+    /* margin-left:0.5rem ; */
   
 
 }
@@ -133,11 +138,12 @@ aspect-ratio: 47/70;
 }
 .macciato img{
      display:block;
-    /* margin:auto; */
-    width: 8.0rem;
-    height: 9rem;
+
+    width: 9rem;
+    height: 11rem;
     padding-top:1rem;
     padding-bottom: 1rem;
+    padding-right: 1rem;
 }
 .cappucino img{
      display:block;
@@ -147,26 +153,29 @@ height: 12rem;
 
 }
 .expresso img{
-    padding-bottom: 2.5rem;
+   
      display:block;
     margin:auto;
-    width: 8.1875rem;
-    height: 9.375rem;
-aspect-ratio: 62/71;
+    width:8.5rem;
+    height:10rem;
+
 }
 .americano img{
      display:block;
     margin:auto;
     width: 8.0rem;
     height: 12rem;
-    padding-top:0.9rem ;
+    padding-top:0.5rem ;
 
 }
-.latte{
-    padding-bottom:1rem ;
+.americano .price , .latte .price{
+    margin-bottom: 9rem;
 }
+/* .latte{
+    padding-bottom:1rem ;
+} */
 .latte img{
-    padding-bottom: 0.7rem;
+   
      display:block;
     margin:auto;
     width: 9.0rem;
@@ -191,8 +200,14 @@ aspect-ratio: 17/14;
     color:#662F1F;
 
 }
-
+.expresso .price{
+    padding: 0;
+}
+.expresso p{
+    padding-top:1.4rem ;
+}
 .coffee p{
+    
     font-family: var(--main);
     font-weight: 600;
 }
@@ -232,3 +247,136 @@ aspect-ratio: 17/14;
     font-size: 1.02rem;
 }
 /* contact us */
+.cont{
+    display: flex;
+    gap:1rem;
+    font-size: 1.25rem;
+    font-weight: 500;
+    align-items: center;
+
+}
+/* form */
+.form input, textarea{
+    background: #ffffff;
+    border:none;
+    padding :1rem;
+    margin:.5rem;
+
+}
+.form input[type="submit"]{
+    background: #AD6345;
+    color:#FFFFFF;
+    font-size: large;
+    border-radius: .5rem;
+}
+* {
+  box-sizing: border-box;
+}
+body{
+    margin: 0;
+}
+
+
+/* footer */
+footer .connect{
+    background: #AD6345;
+    width: 100%;
+   
+}
+.connect .subhead  {
+    color: #FFF;
+font-family: Lora;
+font-size: 1.65rem;
+font-style: normal;
+font-weight: 700;
+line-height: normal;
+text-align: left;
+padding-left: 1.5rem;
+}
+.con{
+   display:flex;
+    width: 10rem;
+    padding-bottom: 2rem;
+    font-family:var(--main) ;
+    color:#FFFFFF;
+    font-size: 1.25rem;
+    font-weight: 600;
+    align-items: center;
+  
+   gap:2.7rem;
+ 
+}
+
+.contain{
+    display: flex;
+    flex-direction: column;
+   
+    padding-left: 1.5rem;
+}
+
+.con svg,
+.con img {
+  width: 35px;
+  height: 35px;
+  display: block;
+  flex-shrink: 0; 
+}
+
+/* opening hours */
+.op{
+    color: #FFF;
+font-family: Lora;
+font-size: 1.25rem;
+font-style: normal;
+font-weight: 700;
+line-height: normal;
+text-align: left;
+padding-left: 1.5rem;
+}
+.time{
+    display: flex;
+    align-items: center;
+    gap:2.0rem;
+    padding-left: 1.5rem;
+    font-family:var(--main) ;
+    color:#FFFFFF;
+    font-size: 0.9375rem;
+    font-weight: 600;
+}
+
+.sitemap{
+    margin-top: 2rem;
+    display: block;
+    text-align: left;
+    padding-left: 1.5rem;
+    color: #FFF;
+font-family: Montserrat;
+font-size: 0.9375rem;
+font-style: normal;
+font-weight: 600;
+line-height: normal;
+padding: 1.5rem;
+}
+.sitemap .subfoot{
+    color: #FFF;
+font-family: Lora;
+font-size: 1.25rem;
+font-style: normal;
+font-weight: 700;
+line-height: normal;
+}
+.end{
+    text-align: center;
+    background: #302E2E;
+    max-width: 100%;
+    padding:0.2rem;
+    font-family:var(--main) ;
+    font-size:0.9375rem ;
+    color: #FFFFFF;
+
+}
+/* submit */
+input[type="submit"]:active{
+    background: #552c1c;
+
+}

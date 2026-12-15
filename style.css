@@ -106,19 +106,18 @@ margin-top:-10.6875rem ;
       margin-top: -15rem;
 }
 
+/* our coffee */
 .subhead{
     font-family: var(--subhead);
-    display: block;
-    margin: auto;
-   width: 12.54rem;
-   height: 2.125rem;
+    text-align: center;
     font-weight: 400;
     font-size: 2.25rem;
 
 }
 
 .coffee{
-   
+   padding-left:0.5rem ;
+   padding-bottom: 1rem;
   width: 9.625rem;
 height: 16.65188rem;  
 border-radius: 1.25rem;
@@ -128,53 +127,108 @@ background: rgba(255, 255, 255, 0.50);
 .mocha img{
      display:block;
     margin:auto;
-    width: 5.875rem;
-height: 8.75rem;
+    width:8rem;
+height:11rem;
 aspect-ratio: 47/70;
 }
 .macciato img{
      display:block;
     /* margin:auto; */
-    width: 7.25rem;
-height: 8.125rem;
-aspect-ratio: 58/65;
+    width: 8.0rem;
+    height: 9rem;
+    padding-top:1rem;
+    padding-bottom: 1rem;
 }
 .cappucino img{
      display:block;
     margin:auto;
-    width: 8.625rem;
-height: 7.75rem;
-aspect-ratio: 69/62;
+    width: 8.0rem;
+height: 12rem;
+
 }
 .expresso img{
+    padding-bottom: 2.5rem;
      display:block;
     margin:auto;
     width: 8.1875rem;
-height: 9.375rem;
+    height: 9.375rem;
 aspect-ratio: 62/71;
 }
 .americano img{
      display:block;
     margin:auto;
-    width: 8.8125rem;
-height: 8.375rem;
-aspect-ratio: 141/134;
+    width: 8.0rem;
+    height: 12rem;
+    padding-top:0.9rem ;
+
+}
+.latte{
+    padding-bottom:1rem ;
 }
 .latte img{
+    padding-bottom: 0.7rem;
      display:block;
     margin:auto;
-    width: 8.5rem;
-height: 7rem;
+    width: 9.0rem;
+height: 12rem;
 aspect-ratio: 17/14;
 }
 .cards{
+
     display: flex;
     flex-wrap: wrap;
     gap:1.3rem;
     margin-left:1.2rem;
+    margin-bottom: 3.2rem;
 
 }
 .subhead:nth-of-type(1){
     margin-bottom: 3.5rem;
    
 }
+.coffee .price{
+    font-family: var(--price);
+    color:#662F1F;
+
+}
+
+.coffee p{
+    font-family: var(--main);
+    font-weight: 600;
+}
+
+/* about */
+.about {
+    font-family:var(--main);
+
+}
+.about .mn{
+    font-family: var(--subhead);
+    font-weight: 500;
+    font-size:1.575rem;
+    text-align: center;
+    width: 16rem;
+    margin: auto;
+    
+}
+.about .subhead{
+    margin-bottom: 1.5rem;
+    font-family: var(--subhead);
+    text-align: center;
+    font-weight: 400;
+    font-size: 2.25rem;
+}
+.about img{
+    border-radius:50%;
+    width: 8.75rem;
+    height: 8.75rem;
+    text-align: center;
+    margin: 2.7rem auto;
+    display: block;
+}
+.about p{
+    font-family: inherit;
+    font-weight: 500;
+    font-size: 1.02rem;
+}
+/* contact us */

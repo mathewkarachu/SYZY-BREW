@@ -105,3 +105,76 @@ margin-top:-10.6875rem ;
       object-position: 50% 5%; 
       margin-top: -15rem;
 }
+
+.subhead{
+    font-family: var(--subhead);
+    display: block;
+    margin: auto;
+   width: 12.54rem;
+   height: 2.125rem;
+    font-weight: 400;
+    font-size: 2.25rem;
+
+}
+
+.coffee{
+   
+  width: 9.625rem;
+height: 16.65188rem;  
+border-radius: 1.25rem;
+background: rgba(255, 255, 255, 0.50);
+}
+
+.mocha img{
+     display:block;
+    margin:auto;
+    width: 5.875rem;
+height: 8.75rem;
+aspect-ratio: 47/70;
+}
+.macciato img{
+     display:block;
+    /* margin:auto; */
+    width: 7.25rem;
+height: 8.125rem;
+aspect-ratio: 58/65;
+}
+.cappucino img{
+     display:block;
+    margin:auto;
+    width: 8.625rem;
+height: 7.75rem;
+aspect-ratio: 69/62;
+}
+.expresso img{
+     display:block;
+    margin:auto;
+    width: 8.1875rem;
+height: 9.375rem;
+aspect-ratio: 62/71;
+}
+.americano img{
+     display:block;
+    margin:auto;
+    width: 8.8125rem;
+height: 8.375rem;
+aspect-ratio: 141/134;
+}
+.latte img{
+     display:block;
+    margin:auto;
+    width: 8.5rem;
+height: 7rem;
+aspect-ratio: 17/14;
+}
+.cards{
+    display: flex;
+    flex-wrap: wrap;
+    gap:1.3rem;
+    margin-left:1.2rem;
+
+}
+.subhead:nth-of-type(1){
+    margin-bottom: 3.5rem;
+   
+}

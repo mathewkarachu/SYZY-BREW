@@ -42,6 +42,9 @@ html, body {
 body{
     background-color:var(--bgcolor);
 }
+.menu-pc {
+    display: none;
+}
 .nav{
     margin:0.5rem;
     display: flex; 
@@ -77,6 +80,9 @@ body{
     height: 13.875rem;
     font-weight:400;
 
+}
+.imgs{
+    display: none;
 }
 .landing img{
     width: 20.125rem;
@@ -399,11 +405,11 @@ input[type="submit"]:active{
 
 /* media queris */
 @media screen and (min-width:577px){
-    .landing{
+    /* .landing{
         display: flex;
         flex-wrap: wrap;
         align-items: center;
-    }
+    } */
     .landing img{
         margin-top: 1rem;
         padding: 0;
@@ -423,9 +429,99 @@ input[type="submit"]:active{
         margin-left: 0;
         margin-right: auto;
     }
+    .nav .logos{
+   
+    font-size: 1.3rem;
+
+}
 }
 
 @media screen and (min-width:1024px){
+.menu-pc{
+    display:block;
+    
+}
+.menu-pc ul{
+    list-style: none;
+    display: flex;
+    gap:1.4em;
+    align-items: left;
+    justify-content: flex-start;
+    color: #000;
+font-family: var(--main);
+font-size: 1.125rem;
+font-style: normal;
+font-weight: 600;
+line-height: normal;
+margin-right: .8em;
+    
+}
+.menu{
+    display: none;
+}
+.landing{
+    /* display: flex; */
+}
+.landing p{
+    width: 22.9375rem;
+height: 10.4375rem;
+}
+.landing .ian{
+    color: #662F1F;
+font-family: Iansui;
+font-size: 4rem;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+letter-spacing: -0.4rem;
+    
+}
+/* .prop{
+    display: flex;
+  
+} */
+/* .pc{
+    
+    display:inline-block;
+   
+   
+} */
+.landing img{
+    max-width: 100%;
+    height: auto;
+}
+.imgs{
+    margin-top: 5rem;
+    display: flex;
+    width: 20rem;
+    height:19rem;
+}
+.pizca{
+   
+    transform: rotate(-16.733deg);
+   
+   
 
+}
+.date{
+    transform: rotate(18.106deg);
 
+}
+.smallerpic{
+    display: none;
+}
+.TRS{
+    display: none;
+}
+.prop{
+    display: flex;
+    gap:1rem;
+}
+.landing p:nth-of-type(2){
+    margin-top: -2rem;
+
+}
+.landing p:nth-of-type(1) {
+  margin-bottom: 0;
+}
 }

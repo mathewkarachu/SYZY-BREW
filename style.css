@@ -249,7 +249,7 @@ aspect-ratio: 17/14;
 
 .cards{
     flex-grow: 1;
-    margin: .5rem;
+    margin: 7rem .5rem;
    
 }
 .about .subhead{
